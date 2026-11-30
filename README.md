@@ -1,5 +1,13 @@
 # InChink
 
+## Table of Contents
+- [About](#about)
+- [Members](#members)
+- [Meeting Schedule](#meeting-schedule)
+- [Contact](#contact)
+- [Tools We Use](#tools-we-use)
+- [Learning Goals](#learning-goals)
+
 ## About
 
 Hi! I am Student A, a Grade 9 student for 2026-2027. I am currently part of the first batch to experience the new curriculum. 
@@ -20,6 +28,9 @@ I am Student B, Nathaniel C. Asaria, my wanted course is engineering, my section
 | Friday | 4:00 PM – 5:00 PM | Reviewing completed tasks and next steps |
 
 ## Contact
+
+Ask us questions through the Issues Tab
+
 ## Tools We Use 
 
 1. GitHub Copilot – An AI coding assistant that helps us write, explain, debug, and complete code.
