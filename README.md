@@ -19,6 +19,11 @@ I am Student B, Nathaniel C. Asaria, my wanted course is engineering, my section
 | Grace Arsenal | Student A | @[sgfarsenal30-ctrl](https://github.com) |
 | Nathaniel Asaria | Student B | @[Rrandomly](https://github.com) |
 
+## Tools We Use 
+
+1. GitHub Copilot – An AI coding assistant that helps us write, explain, debug, and complete code.
+2. GitHub Actions – Automates tasks such as running tests, checking code, and deploying projects.
+3. GitHub Pages – Allows us to host websites directly from a GitHub repository.
 
 ## Contact
 
