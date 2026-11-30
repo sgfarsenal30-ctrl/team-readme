@@ -11,6 +11,14 @@ I am Student B, Nathaniel C. Asaria, my wanted course is engineering, my section
 | Grace Arsenal | Student A | @[sgfarsenal30-ctrl](https://github.com) |
 | Nathaniel Asaria | Student B | @[Rrandomly](https://github.com) |
 
+## Meeting Schedule
+
+| Day | Time | Activity |
+| :--- | :---: | ---: |
+| Monday | 4:00 PM – 5:00 PM | Planning and task assignments |
+| Wednesday | 4:00 PM – 5:00 PM | Progress updates and discussions |
+| Friday | 4:00 PM – 5:00 PM | Reviewing completed tasks and next steps |
+
 ## Contact
 
 Ask us questions through the Issues tab. 
