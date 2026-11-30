@@ -32,6 +32,11 @@ I am Student B, Nathaniel C. Asaria, my wanted course is engineering, my section
 | Monday | 4:00 PM – 5:00 PM | Planning and task assignments |
 | Wednesday | 4:00 PM – 5:00 PM | Progress updates and discussions |
 | Friday | 4:00 PM – 5:00 PM | Reviewing completed tasks and next steps |
+## Tools We Use 
+
+1. GitHub Copilot – An AI coding assistant that helps us write, explain, debug, and complete code.
+2. GitHub Actions – Automates tasks such as running tests, checking code, and deploying projects.
+3. GitHub Pages – Allows us to host websites directly from a GitHub repository.
 
 ## Contact
 
